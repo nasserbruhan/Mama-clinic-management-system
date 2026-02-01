@@ -1,0 +1,7 @@
+{
+  "name": "Mama Healthcare CMS",
+  "description": "A comprehensive clinic management system for Mama Healthcare, featuring appointment scheduling, electronic health records, automated billing, and AI-powered health insights powered by Excel Technology.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
